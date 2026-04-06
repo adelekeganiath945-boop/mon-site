@@ -1,0 +1,267 @@
+body {background-color: #f5f5f5; /*light grey*/
+margin: 0;}
+h1 {color: green;}
+.topbar {background-color: #1aa34a;
+color: white;
+padding: 10px;}
+.topbar .left {display: inline;}
+.topbar .right {float: right;}
+.topbar button {background-color: red;
+color: white;
+border: none;
+padding: 5px 10px;
+border-radius: 15px;}
+/*Navbar*/
+.navbar {background-color: white;
+padding: 20px;}
+.navbar h1 {display: inline;}
+.navbar img {display: inline;}
+/*Push menu to the right*/
+.navbar ul {float: right;}
+.navbar li: first-child {color: green;}
+.navbar li {display: inline;
+margin: 15px;
+font-weight: bold;
+color: black;}
+.container {width: 90%;
+margin: auto;
+left: 80px;}
+/*BANNER CONTAINER*/
+.banner {position: relative;
+ width: 100%;
+overflow: hidden;
+flex-wrap: wrap;}
+/*IMAGE*/
+.banner img {width: 100%;
+height: 400%;
+border-radius: 15px;
+Object-fit: cover; /*IMPORTANT*/}
+/*TEXT ON TOP OF IMAGE*/
+.banner-tag {display: inline-block;
+background: green;
+color: white;
+padding: 10px;
+border-radius: 20px;
+font-size: 20px;
+font-weight: 600;
+margin-top: 70px;
+margin-bottom: 10px;
+position: relative;
+z-index: 9999;}
+.banner-text {position: absolute;
+top: 2%;
+left: 8%;
+color: white;
+transform: translateY(-50%); /*ONLY THIS*/;
+z-index: 2;}
+.text-line {text-align: left;
+margin-top: 10px;
+gap: 25px;}
+.banner-text h1 {font-size: 48px;
+font-weight: bold;
+line-height: 1.2;
+margin-top: 100px;
+color: white;
+display: block; /*THIS pushes buttons down*/}
+.subtitle {font-size: 25px;
+font-weight: 200;
+margin-top :15px;
+position: absolute;
+line-height: 1;}
+/*BUTTONS CONTAINER*/
+.buttons {display: inline-block;
+margin-right: 10px;
+top: 100%;
+position: absolute;
+left: 0%;
+margin-top: 90px;
+z-index: 2;}
+/*BUTTON STYLE*/
+.btn1 {background-color: red;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 20px;
+cursor: pointer;}
+.btn2 {background-color: transparent;
+color: white;
+border: 1px solid white;
+padding: 10px 18px;
+border-radius: 20px;
+cursor: pointer;}
+.overlay {position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 99%;
+background: rgba(0,0,0,0.4);
+z-index: 1;
+overflow: auto;}
+.cards {text-align: center;
+margin-top: 50px;
+margin-top: 30px;}
+.card {display: inline-block;
+width: 21%;
+padding: 20px; 
+vertical-align: top;
+background: white;
+padding: 20px;
+border-radius: 15px;
+box-shadow: 0 5px 10px rgba(0,0,0,0.1);}
+.card h3 {font-size: 22px;
+margin-bottom: 3px;
+color: rgb(28, 230, 28)}
+.card p {font-size: 13px;
+color: #666;}
+/* Logo stays left*/
+.logo {width: 120px; 
+display: inline-block;}
+/*Menu container*/
+.menu {float: right;
+margin-top: 20px}
+/*Menu items*/
+.menu li {display: inline;
+margin: 15px;
+font-weight: bold;}
+.stats {display: inline-block;
+justify-content: space-around;
+padding: 40px;}
+* {box-sizing: border-box;}
+.info-section {margin-top: 30px;
+text-align: left;}
+.info-card {display: inline-block;
+background: white;
+padding: 20px;
+box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+border-radius: 15px;
+margin: 1%;
+vertical-align: top;
+width: 46%;
+box-sizing: border-box;
+overflow: hidden;}
+.info-card h3 {font-size: 25px;
+margin-top: 10px;
+font-weight: bold;}
+.info-card p {font-size: 14px;
+font-weight: 200;
+color: black;
+line-height: 1.4;}
+.card,.info-card {padding: 20px;
+ margin: 1%;
+vertical-align: top;
+height: auto;
+text-align: left;}
+.card h3, .info-card h3 {margin-top: 0;}
+.card p, .info-card p {margin: 10px 0;}
+.info-buttons {margin-top: 15px;
+display: flex;
+gap: 10px;}                                                                                                                                                                                                                                                                                     
+.btn-red {background-color: red;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 10px;}
+.btn-outline-dark {border: 1px solid #333;
+background: white;
+padding: 8px 15px;
+border: 1px solid #333;
+border-radius: 10px;}
+.videos {overflow: hidden;}
+.video-card  {float: left;
+ width: 30%;
+ margin: 1.5%;
+ background: #f5f5f5;
+ border-radius: 10px;
+ padding: 10px;
+ box-sizing: border-box;}
+ .video-card img {width: 100%;
+border-radius: 10px;}
+ .video-card a {display: block;
+margin-top: 10px;
+text-decoration: none;
+color: green;
+font-weight: bold;}
+* {box-sizing: border-box;}
+.actualites-events {
+padding: 40px 20px;}
+.actualites-events h2 {text-align: left; 
+font-size: 2rem;
+margin-bottom: 30px;}
+.events-gallery {/* Container for floats*/}
+.event-card {float: left;
+width: 30%;
+margin-bottom: 20px;
+margin-right: 2%;
+vertical-align: top;
+border-radius: 8px;
+overflow: hidden;
+box-shadow: o 4px 8px rgba(0,0,0,0.1);
+font-size: 16px;
+border: 1px solid #ddd;
+background-color: #fff;}
+/* Remove right margin on last card*/
+.event-card:nth-child(3) {margin-right: 0;}
+.event-card img {width: 100%;
+height: 200px;
+object-fit: cover;}
+.event-card date {padding: 5px 10px;
+color: #888;
+font-size: 0.9rem
+text-align: left;}
+.event-card p {padding: 0 10px 10px 10px;
+margin: 0;}
+.event-card a {color: #1aa34a;
+display: block;}
+/*Footer container*/
+.site-footer {background-color: red;
+color: #f5f5f5;
+padding: 20px;
+display: block;
+font-size: 14px;
+text-align: left;
+margin-top: 30px;
+clear: both;
+width: 100%;}
+/*Top section: logo + nav + ressources*/
+.footer-top {overflow: hidden;
+margin-bottom: 40px;}
+/*Logo*/
+.footer-logo {float: left;
+width: 10%;}
+.footer-logo img {max-width: 100%;}
+/*Navigation*/
+.footer-nav {float: left;
+width: 25%;
+margin-left: 15%;}
+.footer-nav h4 {margin-top: 0;
+font-size: medium;}
+.footer-nav ul {list-style: none;
+padding: 0;
+margin: 0;}
+.footer-nav ul li {margin-bottom: 5px;}
+.footer-nav ul li a {color: #fff;
+text-decoration: none;}
+/*Resources*/
+.footer-resources {float: left;
+width: 25%;
+margin-left: 5%;}
+.footer-resources h4 {margin-top: 0;}
+.footer-resources ul {list-style: none;
+padding: 0;
+margin: 0;}
+.footer-resources ul li {margin-bottom: 5px;}
+.footer-resources ul li a {color: #fff
+text-decoration: none}
+.footer-top: : after {display: table;
+clear: both;}
+.footer-line {height: 1px;
+background-color: #fff;
+margin20px 0;}
+.footer-bottom {text-align: left;}
+.footer-bottom p {margin: 0;}
+@media screen and (max-width: 768px) {
+    .card {
+        width:90%;
+        margin: 10px auto;
+    }
+}
